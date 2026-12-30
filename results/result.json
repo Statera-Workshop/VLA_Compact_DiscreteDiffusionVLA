@@ -1,0 +1,17 @@
+{
+ "name": "rob4_discrete_diffusion_vla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.478,
+ "chance": 0.8008,
+ "first10_loss": 2.82003,
+ "last10_loss": 1.36006,
+ "gpu_h": 0.06,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 09:37",
+ "notes": "Discrete Diffusion VLA (Liang et al. 2025): action tokens are filled in by masked discrete diffusion, easy tokens first, with re-masking of uncertain ones; open loop, normalised actions; 9.7 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
